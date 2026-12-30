@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://associatefoster.github.io/helldivers-2-fps-crash-fixer-settings-optimiz/sitemap.xml
